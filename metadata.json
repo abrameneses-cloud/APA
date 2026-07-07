@@ -1,0 +1,6 @@
+{
+  "name": "Alineador Metodológico y Diagnóstico APA",
+  "description": "Aplicación para analizar la alineación metodológica y el cumplimiento de normas APA 7ma Edición en documentos de Google Drive, guardando los diagnósticos en la carpeta 'Investigación AI'.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
